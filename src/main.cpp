@@ -126,7 +126,7 @@ class $modify(MyPlayLayer, PlayLayer) {
 };
 
 class $modify(MyShareCommentLayer, ShareCommentLayer) {
-	bool init(gd::string title, int charLimit, CommentType type, int id, gd::string desc) {
+	bool init(std::string title, int charLimit, CommentType type, int id, std::string desc) {
 		if (!ShareCommentLayer::init(title, charLimit, type, id, desc)) return false;
 		if (!enabled || (type != CommentType::Account && type != CommentType::Level) || lastLevelID == -1) return true;
 
